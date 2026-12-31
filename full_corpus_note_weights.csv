@@ -1,12 +1,12 @@
-,pitch_class,count,scaled,composer,title
-0,C,181.0,0.1098,Pierre Sandrin,Voulant honneur
-1,C#,8.0,0.0049,Pierre Sandrin,Voulant honneur
-2,D,339.0,0.2057,Pierre Sandrin,Voulant honneur
-3,Eb,3.0,0.0018,Pierre Sandrin,Voulant honneur
-4,E,79.0,0.0479,Pierre Sandrin,Voulant honneur
-5,F,215.0,0.1305,Pierre Sandrin,Voulant honneur
-6,F#,16.0,0.0097,Pierre Sandrin,Voulant honneur
-7,G,286.5,0.1738,Pierre Sandrin,Voulant honneur
-8,A,211.5,0.1283,Pierre Sandrin,Voulant honneur
-9,Bb,213.0,0.1292,Pierre Sandrin,Voulant honneur
-10,Rest,96.0,0.0583,Pierre Sandrin,Voulant honneur
+,PitchClass,Count,Scaled,Composer,Title
+0,C,282.0,0.1296,Giovanni Pierluigi da Palestrina,Veni sponsa Christi
+1,C#,2.0,0.0009,Giovanni Pierluigi da Palestrina,Veni sponsa Christi
+2,D,307.0,0.1411,Giovanni Pierluigi da Palestrina,Veni sponsa Christi
+3,E,202.0,0.0928,Giovanni Pierluigi da Palestrina,Veni sponsa Christi
+4,F,159.0,0.0731,Giovanni Pierluigi da Palestrina,Veni sponsa Christi
+5,F#,13.0,0.006,Giovanni Pierluigi da Palestrina,Veni sponsa Christi
+6,G,359.0,0.165,Giovanni Pierluigi da Palestrina,Veni sponsa Christi
+7,G#,4.0,0.0018,Giovanni Pierluigi da Palestrina,Veni sponsa Christi
+8,A,276.0,0.1268,Giovanni Pierluigi da Palestrina,Veni sponsa Christi
+9,B,152.0,0.0699,Giovanni Pierluigi da Palestrina,Veni sponsa Christi
+10,Rest,420.0,0.193,Giovanni Pierluigi da Palestrina,Veni sponsa Christi
